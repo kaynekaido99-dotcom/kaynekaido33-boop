@@ -3,7 +3,7 @@
 ## Hobby Ecosystem
 
 
-![Coding Terminal](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)
+![Pixel Art](https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif)
 
 ### Languages & Databases
 
